@@ -1,0 +1,31 @@
+.display {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;    
+    background-color: #000000;
+    height: 50px;
+}
+
+.display, 
+table {
+    width: 500px;
+}
+
+.formula {
+    color: #ffffff;
+    font-size: 40px;
+}
+
+table {
+    table-layout: fixed;
+}
+
+table button {
+    border-radius: 10px;
+    width: 100%;
+    height: 50px;
+    font-size: 30px;
+}
+
+
+
