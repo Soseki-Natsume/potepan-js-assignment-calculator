@@ -7,17 +7,17 @@ let isOpeClicked = false;
 let formula = "";
 
 function calculate (a, b, ope) {
-    const ai = parseFloat(a, 10);
-    const bi = parseFloat(b, 10);
+    const af = parseFloat(a, 10);
+    const bf = parseFloat(b, 10);
 
     if (ope === "+") {
-        return ai + bi;
+        return af + bf;
     }else if (ope === "-") {
-        return ai - bi;
+        return af - bf;
     }else if (ope === "*") {
-        return ai * bi;
+        return af * bf;
     }else {
-        return ai / bi;
+        return af / bf;
     }
 }
 
