@@ -3,6 +3,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="main.css">
+    <script src="https://code.jquery.com/jquery-4.1.0.js" integrity="sha256-P4IlcYIfOn3YB0zga4ZJhrt/OdwjOrKSQsdxQykVcM4=" crossorigin="anonymous"></script>
     <title>電卓</title>
 </head>
 <body>
@@ -12,32 +13,32 @@
     <table>
         <tbody>
             <tr>
-                <td><button>7</button></td>
-                <td><button>8</button></td>
-                <td><button>9</button></td>
-                <td><button>+</button></td>
+                <td><button class="num">7</button></td>
+                <td><button class="num">8</button></td>
+                <td><button class="num">9</button></td>
+                <td><button id="plus" class="ope">+</button></td>
             </tr>
             <tr>
-                <td><button>4</button></td>
-                <td><button>5</button></td>
-                <td><button>6</button></td>
-                <td><button>-</button></td>
+                <td><button class="num">4</button></td>
+                <td><button class="num">5</button></td>
+                <td><button class="num">6</button></td>
+                <td><button id="minus" class="ope">-</button></td>
             </tr>
             <tr>
-                <td><button>1</button></td>
-                <td><button>2</button></td>
-                <td><button>3</button></td>
-                <td><button>*</button></td>
+                <td><button class="num">1</button></td>
+                <td><button class="num">2</button></td>
+                <td><button class="num">3</button></td>
+                <td><button id="asterisk" class="ope">*</button></td>
             </tr>
             <tr>
-                <td><button>0</button></td>
-                <td><button>00</button></td>
-                <td><button>.</button></td>
-                <td><button>/</button></td>
+                <td><button class="num">0</button></td>
+                <td><button class="num">00</button></td>
+                <td><button id="dec">.</button></td>
+                <td><button id="slash" class="ope">/</button></td>
             </tr>
             <tr>
-                <td colspan="2"><button>AC</button></td>
-                <td colspan="2"><button>=</button></td>
+                <td colspan="2"><button id="ac">AC</button></td>
+                <td colspan="2"><button id="equal">=</button></td>
             </tr>
         </tbody>
     </table>
