@@ -11,13 +11,13 @@ function calculate (a, b, ope) {
     const bf = parseFloat(b, 10);
 
     if (ope === "+") {
-        return af + bf;
+        return Math.round((af + bf)*10) / 10;
     }else if (ope === "-") {
-        return af - bf;
+        return Math.round((af - bf)*10) / 10;
     }else if (ope === "*") {
-        return af * bf;
+        return Math.round((af * bf)*10) / 10;
     }else {
-        return af / bf;
+        return Math.round((af / bf)*10) / 10;
     }
 }
 
