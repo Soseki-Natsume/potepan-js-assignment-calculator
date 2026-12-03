@@ -21,13 +21,48 @@ function calculate (a, b, ope) {
     }
 }
 
+function isNotZeroFirstCharacter (s) {
+    if (s.slice(0, 1) !== "0" || s.slice(1, 2) === ".") {
+        return true;
+    }else {
+        return false;
+    }
+}
+
 $(function() {
-    $(".num").on("click", function() {
+    $("#zero2").on("click", function() {
         if (!isOpeClicked) {
-            a += $(this).text();
+            if (isNotZeroFirstCharacter(a)) {
+                a += $("#zero2").text();
+            }else {
+                a = zero;
+            }
             formula = a;
         }else {
-            b += $(this).text();
+            if (isNotZeroFirstCharacter(b)) {
+                b += $("#zero2").text();
+            }else {
+                b = zero;
+            }
+            formula = a + ope + b;
+        };
+        $("#formula").text(formula);
+    });
+
+    $(".num").on("click", function() {
+        if (!isOpeClicked) {
+            if (isNotZeroFirstCharacter(a)) {
+                a += $(this).text();
+            }else {
+                a = $(this).text();                
+            }
+            formula = a;
+        }else {
+            if (isNotZeroFirstCharacter(b)) {
+                b += $(this).text();
+            }else {
+                b = $(this).text();
+            }
             formula = a + ope + b;
         };
         $("#formula").text(formula);
